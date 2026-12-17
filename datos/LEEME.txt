@@ -1,0 +1,18 @@
+MODELO A · INFRAESTRUCTURA SEGURA PARA UNA PYME
+Material facilitado por el tutor/a
+==========================================
+
+usuarios.csv
+------------
+Lista de los 25 empleados de la empresa, en 4 departamentos: Dirección (3), Administración (6),
+Comercial (8) y Soporte (8).
+
+Columnas: nombre, apellidos, usuario, departamento
+Codificación: UTF-8, con cabecera en la primera línea y separador de coma.
+
+Se usa en el requisito PY1 (script de alta masiva de usuarios). El script debe leerlo, crear
+usuario, grupo del departamento, carpeta personal y cuenta Samba, no fallar si el usuario ya
+existe y generar un informe.
+
+Ten en cuenta que los nombres llevan tildes y eñes, y que el nombre de usuario ya viene
+normalizado (sin tildes, en minúsculas).
